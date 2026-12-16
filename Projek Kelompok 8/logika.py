@@ -1,24 +1,3 @@
-"""
-logika.py - Logika inti aplikasi Study Planner (Kelompok 8, DDP TI01)
-
-File ini berisi SEMUA logika (tanpa tampilan). Tampilan Streamlit ada di app.py,
-yang memakai file ini lewat:  import logika
-
-Aturan file ini: tidak ada input() dan tidak ada print() di luar blok uji
-(if __name__ == "__main__"), supaya fungsi-fungsinya bisa dipanggil dari app.py.
-
-Isi file:
-  0. inisialisasi_data()                              -> node "Inisialisasi Data" di flowchart
-  1. FITUR 1: ubah_waktu, validasi_jadwal, cek_bentrok,
-              urutkan_jadwal                          -> ditulis Rayhan (cek_bentrok.py)
-  2. FITUR 2: class Tugas, class TugasKelompok,
-              validasi_tugas, buat_tugas,
-              urutkan_tugas (merge sort), data_tabel_tugas
-                                                      -> ditulis Ziqel
-  3. FITUR 3: rekap_jam_belajar()                     -> bagian Nicky (belum diisi)
-  4. FITUR 4: evaluasi_belajar()                      -> bagian Anida (belum diisi)
-"""
-
 from datetime import datetime
 
 
